@@ -303,4 +303,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Repository
 
 - **GitHub**: https://github.com/eunandosouza/VulnManager
-- **Author**: Eunan do Souza
+- **Author**: Fernando Souza

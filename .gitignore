@@ -28,3 +28,5 @@ uv.lock
 .vscode/
 *.swp
 *.swo
+generate_context.py
+project_context.txt
