@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Logs and scans (excluded as requested)
+logs/
+scans/
+
+# Editor files
+.vscode/
+*.swp
+*.swo
