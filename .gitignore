@@ -16,6 +16,14 @@ ENV/
 logs/
 scans/
 
+# Database and environment
+vuln_manager.db
+.env
+uv.lock
+
+# Log files
+*.log
+
 # Editor files
 .vscode/
 *.swp
